@@ -1,0 +1,152 @@
+[
+  {
+    "abbreviation": "GK",
+    "fullName": "Goalkeeper",
+    "russianName": "Вратарь",
+    "description": "Основной игрок, защищающий ворота команды"
+  },
+  {
+    "abbreviation": "SW",
+    "fullName": "Sweeper",
+    "russianName": "Свипер",
+    "description": "Свободный защитник, играющий за линией защиты"
+  },
+  {
+    "abbreviation": "CB",
+    "fullName": "Centre Back",
+    "russianName": "Центральный защитник",
+    "description": "Центральный защитник, также известен как Centre Half"
+  },
+  {
+    "abbreviation": "LCB",
+    "fullName": "Left Centre Back",
+    "russianName": "Левый центральный защитник",
+    "description": "Левый (смещенный от центра) центральный защитник"
+  },
+  {
+    "abbreviation": "RCB",
+    "fullName": "Right Centre Back",
+    "russianName": "Правый центральный защитник",
+    "description": "Правый (смещенный от центра) центральный защитник"
+  },
+  {
+    "abbreviation": "LB",
+    "fullName": "Left Back",
+    "russianName": "Левый защитник",
+    "description": "Левый крайний защитник"
+  },
+  {
+    "abbreviation": "RB",
+    "fullName": "Right Back",
+    "russianName": "Правый защитник",
+    "description": "Правый крайний защитник"
+  },
+  {
+    "abbreviation": "LWB",
+    "fullName": "Left Wing Back",
+    "russianName": "Левый винг-бэк",
+    "description": "Левый крайний защитник с атакующими функциями"
+  },
+  {
+    "abbreviation": "RWB",
+    "fullName": "Right Wing Back",
+    "russianName": "Правый винг-бэк",
+    "description": "Правый крайний защитник с атакующими функциями"
+  },
+  {
+    "abbreviation": "CDM",
+    "fullName": "Central Defensive Midfielder",
+    "russianName": "Центральный опорный полузащитник",
+    "description": "Центральный полузащитник оборонительного плана"
+  },
+  {
+    "abbreviation": "LDM",
+    "fullName": "Left Defensive Midfielder",
+    "russianName": "Левый опорный полузащитник",
+    "description": "Левый (смещенный от центра) полузащитник оборонительного плана"
+  },
+  {
+    "abbreviation": "RDM",
+    "fullName": "Right Defensive Midfielder",
+    "russianName": "Правый опорный полузащитник",
+    "description": "Правый (смещенный от центра) полузащитник оборонительного плана"
+  },
+  {
+    "abbreviation": "CM",
+    "fullName": "Central Midfielder",
+    "russianName": "Центральный полузащитник",
+    "description": "Центральный полузащитник, также известен как Centre Half"
+  },
+  {
+    "abbreviation": "LCM",
+    "fullName": "Left Central Midfielder",
+    "russianName": "Левый центральный полузащитник",
+    "description": "Левый (смещенный от центра) центральный полузащитник"
+  },
+  {
+    "abbreviation": "RCM",
+    "fullName": "Right Central Midfielder",
+    "russianName": "Правый центральный полузащитник",
+    "description": "Правый (смещенный от центра) центральный полузащитник"
+  },
+  {
+    "abbreviation": "LM",
+    "fullName": "Left Midfielder",
+    "russianName": "Левый полузащитник",
+    "description": "Левый крайний полузащитник"
+  },
+  {
+    "abbreviation": "RM",
+    "fullName": "Right Midfielder",
+    "russianName": "Правый полузащитник",
+    "description": "Правый крайний полузащитник"
+  },
+  {
+    "abbreviation": "CAM",
+    "fullName": "Central Attacking Midfielder",
+    "russianName": "Центральный атакующий полузащитник",
+    "description": "Центральный полузащитник атакующего плана"
+  },
+  {
+    "abbreviation": "LAM",
+    "fullName": "Left Attacking Midfielder",
+    "russianName": "Левый атакующий полузащитник",
+    "description": "Левый (смещенный от центра) атакующий полузащитник, также известен как Inside Left"
+  },
+  {
+    "abbreviation": "RAM",
+    "fullName": "Right Attacking Midfielder",
+    "russianName": "Правый атакующий полузащитник",
+    "description": "Правый (смещенный от центра) атакующий полузащитник, также известен как Inside Right"
+  },
+  {
+    "abbreviation": "LW",
+    "fullName": "Left Winger",
+    "russianName": "Левый вингер",
+    "description": "Левый крайний нападающий, также известен как Left Wing Forward или Outside Left"
+  },
+  {
+    "abbreviation": "RW",
+    "fullName": "Right Winger",
+    "russianName": "Правый вингер",
+    "description": "Правый крайний нападающий, также известен как Right Wing Forward или Outside Right"
+  },
+  {
+    "abbreviation": "CS",
+    "fullName": "Central Striker",
+    "russianName": "Центральный нападающий",
+    "description": "Центральный нападающий, также известен как Central Striker или Central Centre Forward"
+  },
+  {
+    "abbreviation": "LS",
+    "fullName": "Left Striker",
+    "russianName": "Левый нападающий",
+    "description": "Левый (смещенный от центра) нападающий, также известен как Left Striker или Left Centre Forward"
+  },
+  {
+    "abbreviation": "RS",
+    "fullName": "Right Striker",
+    "russianName": "Правый нападающий",
+    "description": "Правый (смещенный от центра) нападающий, также известен как Right Striker или Right Centre Forward"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  { "id": 1, "name": "Courtois", "short_position": "GL" },
+  { "id": 2, "name": "Mendy", "short_position": "LB" },
+  { "id": 3, "name": "Militao", "short_position": "LCB" },
+  { "id": 4, "name": "Alaba", "short_position": "RCB" },
+  { "id": 5, "name": "Carvajal", "short_position": "RB" },
+  { "id": 6, "name": "Casemiro", "short_position": "DM" },
+  { "id": 7, "name": "Modric", "short_position": "RCM" },
+  { "id": 8, "name": "Kroos", "short_position": "LCM" },
+  { "id": 9, "name": "Vinicius", "short_position": "RW" },
+  { "id": 10, "name": "Benzema", "short_position": "LW" },
+  { "id": 11, "name": "Mbappe", "short_position": "CF" }
+] 

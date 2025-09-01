@@ -1,0 +1,1090 @@
+{
+    "real-madrid": {
+        "build_up": "4-3-3",
+        "start": [
+            {
+                "name": "Andriy",
+                "surname": "Lunin",
+                "number": 13,
+                "position": "Goalkeeper",
+                "related_position": [
+                    "Goalkeeper"
+                ]
+            },
+            {
+                "name": "Éder",
+                "surname": "Militão",
+                "number": 3,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Defensive Midfielder",
+                    "Right-Back"
+                ]
+            },
+            {
+                "name": "Antonio",
+                "surname": "Rüdiger",
+                "number": 22,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Left-Back"
+                ]
+            },
+            {
+                "name": "Ferland",
+                "surname": "Mendy",
+                "number": 23,
+                "position": "Left-Back",
+                "related_position": [
+                    "Left-Back",
+                    "Left Winger",
+                    "Centre-Back"
+                ]
+            },
+            {
+                "name": "Daniel",
+                "surname": "Carvajal",
+                "number": 2,
+                "position": "Right-Back",
+                "related_position": [
+                    "Right-Back",
+                    "Right Winger",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Aurélien",
+                "surname": "Tchouaméni",
+                "number": 14,
+                "position": "Defensive Midfielder",
+                "related_position": [
+                    "Defensive Midfielder",
+                    "Centre-Back",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Federico",
+                "surname": "Valverde",
+                "number": 8,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Right Winger",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Luka",
+                "surname": "Modrić",
+                "number": 10,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Attacking Midfielder",
+                    "Right Winger"
+                ]
+            },
+            {
+                "name": "Jude",
+                "surname": "Bellingham",
+                "number": 5,
+                "position": "Attacking Midfielder",
+                "related_position": [
+                    "Attacking Midfielder",
+                    "Central Midfielder",
+                    "Centre-Forward"
+                ]
+            },
+            {
+                "name": "Vinícius",
+                "surname": "Junior",
+                "number": 7,
+                "position": "Left Winger",
+                "related_position": [
+                    "Left Winger",
+                    "Centre-Forward",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Kylian",
+                "surname": "Mbappé",
+                "number": 9,
+                "position": "Centre-Forward",
+                "related_position": [
+                    "Centre-Forward",
+                    "Left Winger",
+                    "Right Winger"
+                ]
+            }
+        ],
+        "bench": [
+            {
+                "name": "Fran",
+                "surname": "González",
+                "number": 26,
+                "position": "Goalkeeper",
+                "related_position": [
+                    "Goalkeeper"
+                ]
+            },
+            {
+                "name": "Raúl",
+                "surname": "Asencio",
+                "number": 35,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Left-Back"
+                ]
+            },
+            {
+                "name": "David",
+                "surname": "Alaba",
+                "number": 4,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Left-Back",
+                    "Defensive Midfielder"
+                ]
+            },
+            {
+                "name": "Jesús",
+                "surname": "Vallejo",
+                "number": 18,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Defensive Midfielder"
+                ]
+            },
+            {
+                "name": "Fran",
+                "surname": "García",
+                "number": 20,
+                "position": "Left-Back",
+                "related_position": [
+                    "Left-Back",
+                    "Left Winger"
+                ]
+            },
+            {
+                "name": "Lucas",
+                "surname": "Vázquez",
+                "number": 17,
+                "position": "Right-Back",
+                "related_position": [
+                    "Right-Back",
+                    "Right Winger",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Eduardo",
+                "surname": "Camavinga",
+                "number": 6,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Defensive Midfielder",
+                    "Left-Back"
+                ]
+            },
+            {
+                "name": "Dani",
+                "surname": "Ceballos",
+                "number": 19,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Attacking Midfielder",
+                    "Right Winger"
+                ]
+            },
+            {
+                "name": "Rodrygo",
+                "surname": "",
+                "number": 11,
+                "position": "Right Winger",
+                "related_position": [
+                    "Right Winger",
+                    "Centre-Forward",
+                    "Left Winger"
+                ]
+            },
+            {
+                "name": "Arda",
+                "surname": "Güler",
+                "number": 15,
+                "position": "Right Winger",
+                "related_position": [
+                    "Right Winger",
+                    "Attacking Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Brahim",
+                "surname": "Díaz",
+                "number": 21,
+                "position": "Right Winger",
+                "related_position": [
+                    "Right Winger",
+                    "Attacking Midfielder",
+                    "Centre-Forward"
+                ]
+            },
+            {
+                "name": "Endrick",
+                "surname": "",
+                "number": 16,
+                "position": "Centre-Forward",
+                "related_position": [
+                    "Centre-Forward",
+                    "Right Winger"
+                ]
+            }
+        ]
+    },
+    "barcelona": {
+        "build_up": "4-3-3",
+        "start": [
+            {
+                "name": "Marc-André",
+                "surname": "ter Stegen",
+                "number": 1,
+                "position": "Goalkeeper",
+                "related_position": [
+                    "Goalkeeper"
+                ]
+            },
+            {
+                "name": "Pau",
+                "surname": "Cubarsí",
+                "number": 2,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Defensive Midfielder"
+                ]
+            },
+            {
+                "name": "Ronald",
+                "surname": "Araújo",
+                "number": 4,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Right-Back"
+                ]
+            },
+            {
+                "name": "Alejandro",
+                "surname": "Balde",
+                "number": 3,
+                "position": "Left-Back",
+                "related_position": [
+                    "Left-Back",
+                    "Left Winger"
+                ]
+            },
+            {
+                "name": "Jules",
+                "surname": "Koundé",
+                "number": 23,
+                "position": "Right-Back",
+                "related_position": [
+                    "Right-Back",
+                    "Centre-Back"
+                ]
+            },
+            {
+                "name": "Marc",
+                "surname": "Casadó",
+                "number": 17,
+                "position": "Defensive Midfielder",
+                "related_position": [
+                    "Defensive Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Pedri",
+                "surname": "",
+                "number": 8,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Gavi",
+                "surname": "",
+                "number": 6,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Raphinha",
+                "surname": "",
+                "number": 11,
+                "position": "Left Winger",
+                "related_position": [
+                    "Left Winger",
+                    "Right Winger",
+                    "Centre-Forward"
+                ]
+            },
+            {
+                "name": "Lamine",
+                "surname": "Yamal",
+                "number": 19,
+                "position": "Right Winger",
+                "related_position": [
+                    "Right Winger",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Robert",
+                "surname": "Lewandowski",
+                "number": 9,
+                "position": "Centre-Forward",
+                "related_position": [
+                    "Centre-Forward",
+                    "Attacking Midfielder"
+                ]
+            }
+        ],
+        "bench": [
+            {
+                "name": "Iñaki",
+                "surname": "Peña",
+                "number": 13,
+                "position": "Goalkeeper",
+                "related_position": [
+                    "Goalkeeper"
+                ]
+            },
+            {
+                "name": "Wojciech",
+                "surname": "Szczęsny",
+                "number": 25,
+                "position": "Goalkeeper",
+                "related_position": [
+                    "Goalkeeper"
+                ]
+            },
+            {
+                "name": "Andreas",
+                "surname": "Christensen",
+                "number": 15,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Defensive Midfielder"
+                ]
+            },
+            {
+                "name": "Eric",
+                "surname": "García",
+                "number": 24,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Defensive Midfielder"
+                ]
+            },
+            {
+                "name": "Iñigo",
+                "surname": "Martínez",
+                "number": 5,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Left-Back"
+                ]
+            },
+            {
+                "name": "Gerard",
+                "surname": "Martín",
+                "number": 35,
+                "position": "Left-Back",
+                "related_position": [
+                    "Left-Back",
+                    "Left Winger"
+                ]
+            },
+            {
+                "name": "Héctor",
+                "surname": "Fort",
+                "number": 32,
+                "position": "Right-Back",
+                "related_position": [
+                    "Right-Back",
+                    "Centre-Back"
+                ]
+            },
+            {
+                "name": "Marc",
+                "surname": "Bernal",
+                "number": 28,
+                "position": "Defensive Midfielder",
+                "related_position": [
+                    "Defensive Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Frenkie",
+                "surname": "de Jong",
+                "number": 21,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Defensive Midfielder",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Dani",
+                "surname": "Olmo",
+                "number": 20,
+                "position": "Attacking Midfielder",
+                "related_position": [
+                    "Attacking Midfielder",
+                    "Central Midfielder",
+                    "Right Winger"
+                ]
+            },
+            {
+                "name": "Fermín",
+                "surname": "López",
+                "number": 16,
+                "position": "Attacking Midfielder",
+                "related_position": [
+                    "Attacking Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Pablo",
+                "surname": "Torre",
+                "number": 14,
+                "position": "Attacking Midfielder",
+                "related_position": [
+                    "Attacking Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Ansu",
+                "surname": "Fati",
+                "number": 10,
+                "position": "Left Winger",
+                "related_position": [
+                    "Left Winger",
+                    "Centre-Forward",
+                    "Right Winger"
+                ]
+            },
+            {
+                "name": "Ferran",
+                "surname": "Torres",
+                "number": 7,
+                "position": "Centre-Forward",
+                "related_position": [
+                    "Centre-Forward",
+                    "Right Winger",
+                    "Left Winger"
+                ]
+            },
+            {
+                "name": "Pau",
+                "surname": "Víctor",
+                "number": 18,
+                "position": "Centre-Forward",
+                "related_position": [
+                    "Centre-Forward",
+                    "Right Winger"
+                ]
+            }
+        ]
+    },
+    "manchester-city": {
+        "build_up": "4-3-3",
+        "start": [
+            {
+                "name": "Ederson",
+                "surname": "",
+                "number": 31,
+                "position": "Goalkeeper",
+                "related_position": [
+                    "Goalkeeper"
+                ]
+            },
+            {
+                "name": "Rúben",
+                "surname": "Dias",
+                "number": 3,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Defensive Midfielder"
+                ]
+            },
+            {
+                "name": "Manuel",
+                "surname": "Akanji",
+                "number": 25,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Right-Back"
+                ]
+            },
+            {
+                "name": "Joško",
+                "surname": "Gvardiol",
+                "number": 24,
+                "position": "Left-Back",
+                "related_position": [
+                    "Left-Back",
+                    "Centre-Back",
+                    "Left Winger"
+                ]
+            },
+            {
+                "name": "Rico",
+                "surname": "Lewis",
+                "number": 82,
+                "position": "Right-Back",
+                "related_position": [
+                    "Right-Back",
+                    "Central Midfielder",
+                    "Defensive Midfielder"
+                ]
+            },
+            {
+                "name": "Rodri",
+                "surname": "",
+                "number": 16,
+                "position": "Defensive Midfielder",
+                "related_position": [
+                    "Defensive Midfielder",
+                    "Centre-Back",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Mateo",
+                "surname": "Kovačić",
+                "number": 8,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Defensive Midfielder",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Kevin",
+                "surname": "De Bruyne",
+                "number": 17,
+                "position": "Attacking Midfielder",
+                "related_position": [
+                    "Attacking Midfielder",
+                    "Central Midfielder",
+                    "Right Winger"
+                ]
+            },
+            {
+                "name": "Jack",
+                "surname": "Grealish",
+                "number": 10,
+                "position": "Left Winger",
+                "related_position": [
+                    "Left Winger",
+                    "Attacking Midfielder",
+                    "Right Winger"
+                ]
+            },
+            {
+                "name": "Savinho",
+                "surname": "",
+                "number": 26,
+                "position": "Right Winger",
+                "related_position": [
+                    "Right Winger",
+                    "Left Winger",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Erling",
+                "surname": "Haaland",
+                "number": 9,
+                "position": "Centre-Forward",
+                "related_position": [
+                    "Centre-Forward"
+                ]
+            }
+        ],
+        "bench": [
+            {
+                "name": "Stefan",
+                "surname": "Ortega",
+                "number": 18,
+                "position": "Goalkeeper",
+                "related_position": [
+                    "Goalkeeper"
+                ]
+            },
+            {
+                "name": "Scott",
+                "surname": "Carson",
+                "number": 33,
+                "position": "Goalkeeper",
+                "related_position": [
+                    "Goalkeeper"
+                ]
+            },
+            {
+                "name": "Abdukodir",
+                "surname": "Khusanov",
+                "number": 45,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Right-Back"
+                ]
+            },
+            {
+                "name": "Nathan",
+                "surname": "Aké",
+                "number": 6,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Left-Back"
+                ]
+            },
+            {
+                "name": "John",
+                "surname": "Stones",
+                "number": 5,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Defensive Midfielder"
+                ]
+            },
+            {
+                "name": "Vitor",
+                "surname": "Reis",
+                "number": 22,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Right-Back"
+                ]
+            },
+            {
+                "name": "Nico",
+                "surname": "González",
+                "number": 14,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Defensive Midfielder",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Matheus",
+                "surname": "Nunes",
+                "number": 27,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Right Winger",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "İlkay",
+                "surname": "Gündoğan",
+                "number": 19,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Attacking Midfielder",
+                    "Defensive Midfielder"
+                ]
+            },
+            {
+                "name": "Bernardo",
+                "surname": "Silva",
+                "number": 20,
+                "position": "Attacking Midfielder",
+                "related_position": [
+                    "Attacking Midfielder",
+                    "Central Midfielder",
+                    "Right Winger"
+                ]
+            },
+            {
+                "name": "Claudio",
+                "surname": "Echeverri",
+                "number": 30,
+                "position": "Attacking Midfielder",
+                "related_position": [
+                    "Attacking Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "James",
+                "surname": "McAtee",
+                "number": 87,
+                "position": "Attacking Midfielder",
+                "related_position": [
+                    "Attacking Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Nico",
+                "surname": "O'Reilly",
+                "number": 75,
+                "position": "Attacking Midfielder",
+                "related_position": [
+                    "Attacking Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Jérémy",
+                "surname": "Doku",
+                "number": 11,
+                "position": "Left Winger",
+                "related_position": [
+                    "Left Winger",
+                    "Right Winger",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Phil",
+                "surname": "Foden",
+                "number": 47,
+                "position": "Right Winger",
+                "related_position": [
+                    "Right Winger",
+                    "Attacking Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Oscar",
+                "surname": "Bobb",
+                "number": 52,
+                "position": "Right Winger",
+                "related_position": [
+                    "Right Winger",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Omar",
+                "surname": "Marmoush",
+                "number": 7,
+                "position": "Centre-Forward",
+                "related_position": [
+                    "Centre-Forward",
+                    "Left Winger",
+                    "Right Winger"
+                ]
+            }
+        ]
+    },
+    "arsenal": {
+        "build_up": "4-3-3",
+        "start": [
+            {
+                "name": "David",
+                "surname": "Raya",
+                "number": 22,
+                "pos": "GK",
+                "position": "Goalkeeper",
+                "related_position": [
+                    "Goalkeeper"
+                ]
+            },
+            {
+                "name": "William",
+                "surname": "Saliba",
+                "number": 2,
+                "pos": "CB",
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Right-Back"
+                ]
+            },
+            {
+                "name": "Gabriel",
+                "surname": "Magalhães",
+                "number": 6,
+                "pos": "CB",
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Left-Back"
+                ]
+            },
+            {
+                "name": "Oleksandr",
+                "surname": "Zinchenko",
+                "number": 17,
+                "pos": "LB",
+                "position": "Left-Back",
+                "related_position": [
+                    "Left-Back",
+                    "Central Midfielder",
+                    "Left Winger"
+                ]
+            },
+            {
+                "name": "Ben",
+                "surname": "White",
+                "number": 4,
+                "pos": "RB",
+                "position": "Right-Back",
+                "related_position": [
+                    "Right-Back",
+                    "Centre-Back",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Thomas",
+                "surname": "Partey",
+                "number": 5,
+                "pos": "CDM",
+                "position": "Defensive Midfielder",
+                "related_position": [
+                    "Defensive Midfielder",
+                    "Central Midfielder",
+                    "Right-Back"
+                ]
+            },
+            {
+                "name": "Declan",
+                "surname": "Rice",
+                "number": 41,
+                "pos": "CM",
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Defensive Midfielder"
+                ]
+            },
+            {
+                "name": "Martin",
+                "surname": "Ødegaard",
+                "number": 8,
+                "pos": "AM",
+                "position": "Attacking Midfielder",
+                "related_position": [
+                    "Attacking Midfielder",
+                    "Central Midfielder",
+                    "Right Winger"
+                ]
+            },
+            {
+                "name": "Gabriel",
+                "surname": "Martinelli",
+                "number": 11,
+                "pos": "LW",
+                "position": "Left Winger",
+                "related_position": [
+                    "Left Winger",
+                    "Centre-Forward",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Bukayo",
+                "surname": "Saka",
+                "number": 7,
+                "pos": "RW",
+                "position": "Right Winger",
+                "related_position": [
+                    "Right Winger",
+                    "Attacking Midfielder",
+                    "Right-Back"
+                ]
+            },
+            {
+                "name": "Kai",
+                "surname": "Havertz",
+                "number": 29,
+                "pos": "CF",
+                "position": "Centre-Forward",
+                "related_position": [
+                    "Centre-Forward",
+                    "Attacking Midfielder",
+                    "Central Midfielder"
+                ]
+            }
+        ],
+        "bench": [
+            {
+                "name": "Neto",
+                "surname": "",
+                "number": 32,
+                "position": "Goalkeeper",
+                "related_position": [
+                    "Goalkeeper"
+                ]
+            },
+            {
+                "name": "Jakub",
+                "surname": "Kiwior",
+                "number": 15,
+                "position": "Centre-Back",
+                "related_position": [
+                    "Centre-Back",
+                    "Left-Back"
+                ]
+            },
+            {
+                "name": "Riccardo",
+                "surname": "Calafiori",
+                "number": 33,
+                "position": "Left-Back",
+                "related_position": [
+                    "Left-Back",
+                    "Centre-Back",
+                    "Left Winger"
+                ]
+            },
+            {
+                "name": "Myles",
+                "surname": "Lewis-Skelly",
+                "number": 49,
+                "position": "Left-Back",
+                "related_position": [
+                    "Left-Back",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Kieran",
+                "surname": "Tierney",
+                "number": 3,
+                "position": "Left-Back",
+                "related_position": [
+                    "Left-Back",
+                    "Left Winger"
+                ]
+            },
+            {
+                "name": "Jurriën",
+                "surname": "Timber",
+                "number": 12,
+                "position": "Right-Back",
+                "related_position": [
+                    "Right-Back",
+                    "Centre-Back",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Takehiro",
+                "surname": "Tomiyasu",
+                "number": 18,
+                "position": "Right-Back",
+                "related_position": [
+                    "Right-Back",
+                    "Centre-Back",
+                    "Left-Back"
+                ]
+            },
+            {
+                "name": "Jorginho",
+                "surname": "",
+                "number": 20,
+                "position": "Defensive Midfielder",
+                "related_position": [
+                    "Defensive Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Mikel",
+                "surname": "Merino",
+                "number": 23,
+                "position": "Central Midfielder",
+                "related_position": [
+                    "Central Midfielder",
+                    "Defensive Midfielder",
+                    "Attacking Midfielder"
+                ]
+            },
+            {
+                "name": "Leandro",
+                "surname": "Trossard",
+                "number": 19,
+                "position": "Left Winger",
+                "related_position": [
+                    "Left Winger",
+                    "Attacking Midfielder",
+                    "Centre-Forward"
+                ]
+            },
+            {
+                "name": "Ethan",
+                "surname": "Nwaneri",
+                "number": 53,
+                "position": "Right Winger",
+                "related_position": [
+                    "Right Winger",
+                    "Attacking Midfielder",
+                    "Central Midfielder"
+                ]
+            },
+            {
+                "name": "Raheem",
+                "surname": "Sterling",
+                "number": 30,
+                "position": "Right Winger",
+                "related_position": [
+                    "Right Winger",
+                    "Left Winger",
+                    "Centre-Forward"
+                ]
+            },
+            {
+                "name": "Gabriel",
+                "surname": "Jesus",
+                "number": 9,
+                "position": "Centre-Forward",
+                "related_position": [
+                    "Centre-Forward",
+                    "Right Winger",
+                    "Attacking Midfielder"
+                ]
+            }
+        ]
+    }
+}
