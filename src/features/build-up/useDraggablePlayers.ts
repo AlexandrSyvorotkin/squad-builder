@@ -1,18 +1,37 @@
 import { useState, useRef } from "react"
+import { getPositionCoordinates } from "./getPositionCoordinates"
 
-type PlayerPosition = { id: string; left: number; bottom: number } // % позиции центра
+export type PlayerPosition = { id: string; left: number; bottom: number; position?: string, isChosen: boolean, name: string, img: string } // % позиции центра
 
-export function useDraggablePlayers(initialPlayers: string[]) {
+import type { Position } from './getPositionCoordinates'
+
+export type InitialPlayer = { id: string; position: Position, name: string, img: string }
+
+export function useDraggablePlayers(initialPlayers: InitialPlayer[]) {
 	const [positions, setPositions] = useState<PlayerPosition[]>(
-		initialPlayers.map((id) => ({ id, left: 3.5, bottom: 2.5 }))
+		initialPlayers.map((player) => {
+			const coordinates = getPositionCoordinates(player.position)
+			return {
+				id: player.id,
+				position: player.position,
+				isChosen: false,
+				name: player.name,
+				img: player.img,
+				...coordinates
+			}
+		})
 	)
 	const [draggingId, setDraggingId] = useState<string | null>(null)
 	const [dragOffset, setDragOffset] = useState<{ x: number; y: number }>({ x: 0, y: 0 })
+	const [selectedPlayerId, setSelectedPlayerId] = useState<string | null>(null)
+	const [isPositionSwappingActive, setIsPositionSwappingActive] = useState(false)
+	const [didDrag, setDidDrag] = useState(false) // 👈 новый флаг
 	const containerRef = useRef<HTMLDivElement>(null)
 
 	const handleMouseDown = (id: string, e: React.MouseEvent) => {
 		e.preventDefault()
 		setDraggingId(id)
+		setDidDrag(false) // сброс флага
 
 		const rect = containerRef.current?.getBoundingClientRect()
 		const player = positions.find((p) => p.id === id)
@@ -28,6 +47,7 @@ export function useDraggablePlayers(initialPlayers: string[]) {
 
 	const handleMouseMove = (e: React.MouseEvent) => {
 		if (!draggingId || !containerRef.current) return
+		setDidDrag(true) // 👈 при движении ставим флаг
 
 		const rect = containerRef.current.getBoundingClientRect()
 
@@ -56,10 +76,70 @@ export function useDraggablePlayers(initialPlayers: string[]) {
 		setDraggingId(null)
 	}
 
+	const onSwitchPlayerPosition = (id: string) => {
+		if (didDrag) {
+			setDidDrag(false)
+			return
+		}
+		if (!selectedPlayerId) {
+			setIsPositionSwappingActive(true)
+			// Первый клик - выбираем игрока
+			setSelectedPlayerId(id)
+			setPositions((prev) =>
+				prev.map((p) =>
+					p.id === id ? { ...p, isChosen: true } : p
+				)
+			)
+		} else if (selectedPlayerId === id) {
+			// Повторный клик на того же игрока - отменяем выбор
+			
+			setSelectedPlayerId(null)
+			setPositions((prev) =>
+				prev.map((p) =>
+					p.id === id ? { ...p, isChosen: false } : p
+				)
+			)
+		} else {
+			// Клик на другого игрока - меняем позиции
+			const firstPlayer = positions.find((p) => p.id === selectedPlayerId)
+			const secondPlayer = positions.find((p) => p.id === id)
+			setIsPositionSwappingActive(true)
+			if (firstPlayer && secondPlayer) {
+				setPositions((prev) =>
+					prev.map((p) => {
+						if (p.id === selectedPlayerId) {
+							return {
+								...p,
+								left: secondPlayer.left,
+								bottom: secondPlayer.bottom,
+								isChosen: false
+							}
+						}
+						if (p.id === id) {
+							return {
+								...p,
+								left: firstPlayer.left,
+								bottom: firstPlayer.bottom,
+								isChosen: false
+							}
+						}
+						return p
+					})
+				)
+			}
+			setSelectedPlayerId(null)
+			setTimeout(() => {
+				setIsPositionSwappingActive(false)
+			}, 500)
+		}
+	}
+
 	return {
 		containerRef,
 		positions, // всегда в %
 		draggingId,
+		onSwitchPlayerPosition,
+		isPositionSwappingActive,
 		bind: {
 			onMouseMove: handleMouseMove,
 			onMouseUp: handleMouseUp,

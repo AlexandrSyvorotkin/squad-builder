@@ -22,20 +22,22 @@ const FIELD_LIMITS = {
   step: 200,
   defaultWidth: 600,
   defaultHeight: 800,
+  orientation: 'vertical'
 } as const;
 
 
 function App() {
 
-  console.log(teamMock)
-
   const [fieldParameters, setFieldParameters] = useState<{ width: number; height: number }>({
     width: FIELD_LIMITS.defaultWidth,
     height: FIELD_LIMITS.defaultHeight,
   })
+  const [orientation, setOrientation] = useState<'vertical' | 'horizontal'>(FIELD_LIMITS.orientation)
 
   const teams = Object.keys(teamMock)
   const [zoneOverlay, setZoneOverlay] = useState(true)
+
+  const fieldOrientation = orientation === 'horizontal' ? 'rotate-180' : ''
 
   return (
     <div className='flex flex-col items-center justify-center h-screen'>
@@ -44,10 +46,10 @@ function App() {
         <Toggle onClick={() => setZoneOverlay(!zoneOverlay)}>Zone overlay</Toggle>
         <SelectBuildUp buildUps={buildUps} />
       </div>
-      <div className='relative'>
+      <div className={`relative transition-transform duration-500 ease-in-out ${fieldOrientation}`}>
         <Field fieldHeight={fieldParameters.height} fieldWidth={fieldParameters.width} />
         {zoneOverlay && <ZoneOverlay />}
-        <BuildUp />
+        <BuildUp orientation={orientation} />
       </div>
       <SizeControls
         onAddSize={() => setFieldParameters(prev => ({
@@ -62,8 +64,12 @@ function App() {
           width: FIELD_LIMITS.defaultWidth,
           height: FIELD_LIMITS.defaultHeight,
         })}
+        onSwitchHorizontal={() => setOrientation('horizontal')}
+        onSwitchVertical={() => setOrientation('vertical')}
         disabledAdd={fieldParameters.width === FIELD_LIMITS.maxWidth || fieldParameters.height === FIELD_LIMITS.maxHeight}
         disabledSubtract={fieldParameters.width === FIELD_LIMITS.minWidth || fieldParameters.height === FIELD_LIMITS.minHeight}
+        disabledSwitchHorizontal={orientation === 'horizontal'}
+        disabledSwitchVertical={orientation === 'vertical'}
       />
     </div>
   )
